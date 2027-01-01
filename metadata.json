@@ -1,0 +1,8 @@
+{
+  "name": "Matrix Karya Konstruksi",
+  "description": "Aplikasi web dinamis berbasis PWA untuk perusahaan kontraktor umum lengkap dengan portofolio proyek, estimasi biaya awal, permintaan penawaran, dan panel admin CMS yang siap terhubung ke database MySQL di VPS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

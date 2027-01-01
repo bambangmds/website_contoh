@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #000000;
+  --color-canvas-soft: #12343b;
+  --color-canvas-alt: #000080;
+  --color-surface: #12343b;
+  --color-surface-elevated: #17434d;
+  --color-line: #1f535e;
+  --color-line-strong: #2b6e7c;
+  --color-brand: #000080;
+  --color-brand-elevated: #12343b;
+  --color-brand-deep: #000000;
+  --color-brand-border: #1f535e;
+  --color-ink: #eef3f8;
+  --color-ink-muted: #c2d0de;
+  --color-ink-subtle: #94a8bd;
+  --color-accent: #b45309;
+  --color-accent-hover: #c9620d;
+  --color-accent-soft: #f5b971;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    font-family: var(--font-sans);
+    background-color: #000000;
+    color: #eef3f8;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #000000;
+    color: #eef3f8;
+  }
+}
+
+.hero-surface {
+  background:
+    radial-gradient(ellipse 68% 60% at 86% 18%, rgba(0, 0, 128, 0.58), transparent 68%),
+    radial-gradient(ellipse 64% 58% at 14% 85%, rgba(18, 52, 59, 0.72), transparent 68%),
+    #000000;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
